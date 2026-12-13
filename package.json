@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "vite build",
+    "build:web": "vite build --config vite.web.config.js",
     "test": "vitest run",
     "benchmark": "node scripts/benchmark.mjs",
     "test:e2e": "node tests/e2e/extension.e2e.mjs"
