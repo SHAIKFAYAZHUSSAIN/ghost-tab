@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   ShieldCheck,
   GitBranch,
@@ -6,27 +6,92 @@ import {
   Layers,
   Sparkles,
   CheckCircle2,
-  Terminal,
   ExternalLink,
   Download,
   Mail,
   User,
-  FolderArchive
+  FolderArchive,
+  Menu,
+  X
 } from 'lucide-react';
 import MockGhostTabPanel from './MockGhostTabPanel.jsx';
 
+const BENCHMARK_ROWS = [
+  {
+    scenario: 'Dense Multi-Day',
+    method: 'V1 Time + Domain',
+    precision: '0.2083',
+    recall: '1.0000',
+    f1: '0.3448',
+    ari: '0.0000',
+    incorrect: '0.8810',
+    noise: '1.0000',
+    winner: false
+  },
+  {
+    scenario: 'Dense Multi-Day',
+    method: 'V2 Behaviour Graph',
+    precision: '1.0000',
+    recall: '1.0000',
+    f1: '1.0000',
+    ari: '1.0000',
+    incorrect: '0.4186',
+    noise: '0.8000',
+    winner: false
+  },
+  {
+    scenario: 'Dense Multi-Day',
+    method: 'V3 Hybrid Ghost Graph',
+    precision: '1.0000',
+    recall: '1.0000',
+    f1: '1.0000',
+    ari: '1.0000',
+    incorrect: '0.0000',
+    noise: '0.0000',
+    winner: true
+  },
+  {
+    scenario: 'Sparse Cold-Start',
+    method: 'V2 Behaviour Graph',
+    precision: '0.4167',
+    recall: '0.5556',
+    f1: '0.4762',
+    ari: '0.2667',
+    incorrect: '0.6154',
+    noise: '0.5000',
+    winner: false
+  },
+  {
+    scenario: 'Sparse Cold-Start',
+    method: 'V3 Hybrid Ghost Graph',
+    precision: '1.0000',
+    recall: '0.7778',
+    f1: '0.8750',
+    ari: '0.8400',
+    incorrect: '0.0000',
+    noise: '0.0000',
+    winner: true
+  }
+];
+
 export default function LandingApp() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <div className="lp-root">
       <nav className="lp-nav">
         <div className="lp-container lp-nav-inner">
-          <div className="lp-brand">
+          <a href="#" className="lp-brand" onClick={closeMenu}>
             <img src="/icons/icon48.png" alt="Ghost Tab icon" width={28} height={28} />
             <span>Ghost Tab</span>
-          </div>
+          </a>
+
           <div className="lp-nav-links">
             <a href="#demo">Demo Video</a>
             <a href="#preview">Interactive UI</a>
+            <a href="#benchmarks">Algorithm</a>
             <a href="#install">Download &amp; Setup</a>
             <a href="#contact">Contact</a>
             <a
@@ -38,7 +103,44 @@ export default function LandingApp() {
               <GitBranch size={14} /> GitHub
             </a>
           </div>
+
+          <div className="lp-mobile-nav-actions">
+            <a
+              href="/ghost-tab-extension.zip"
+              download="ghost-tab-extension.zip"
+              className="lp-mobile-dl"
+            >
+              <Download size={14} /> ZIP
+            </a>
+            <button
+              type="button"
+              className="lp-menu-toggle"
+              aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              {menuOpen ? <X size={20} /> : <Menu size={20} />}
+            </button>
+          </div>
         </div>
+
+        {menuOpen && (
+          <div className="lp-mobile-drawer">
+            <a href="#demo" onClick={closeMenu}>Demo Video</a>
+            <a href="#preview" onClick={closeMenu}>Interactive Side Panel</a>
+            <a href="#benchmarks" onClick={closeMenu}>Ghost Graph Benchmarks</a>
+            <a href="#install" onClick={closeMenu}>Download &amp; Setup Guide</a>
+            <a href="#contact" onClick={closeMenu}>Contact Fayaz</a>
+            <a
+              href="https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab"
+              target="_blank"
+              rel="noreferrer"
+              onClick={closeMenu}
+            >
+              <GitBranch size={15} /> View on GitHub
+            </a>
+          </div>
+        )}
       </nav>
 
       <header className="lp-hero">
@@ -84,7 +186,7 @@ export default function LandingApp() {
 
             <div className="lp-video-card" id="demo">
               <div className="lp-video-header">
-                <span>30-Second Product Demo (Light Mode Chrome)</span>
+                <span>30-Second Product Demo</span>
                 <span>1080p · MP4</span>
               </div>
               <video
@@ -153,11 +255,12 @@ export default function LandingApp() {
             before suggesting groups.
           </p>
 
-          <div className="lp-table-wrap">
+          {/* Desktop comparison table */}
+          <div className="lp-table-wrap lp-desktop-only">
             <table className="lp-table">
               <thead>
                 <tr>
-                  <th>Benchmark Scenario &amp; Algorithm</th>
+                  <th>Scenario &amp; Algorithm</th>
                   <th>Precision</th>
                   <th>Recall</th>
                   <th>F1 Score</th>
@@ -167,53 +270,52 @@ export default function LandingApp() {
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>Dense Multi-Day · V1 Time + Domain</td>
-                  <td>0.2083</td>
-                  <td>1.0000</td>
-                  <td>0.3448</td>
-                  <td>0.0000</td>
-                  <td>0.8810</td>
-                  <td>1.0000</td>
-                </tr>
-                <tr>
-                  <td>Dense Multi-Day · V2 Behaviour Graph</td>
-                  <td>1.0000</td>
-                  <td>1.0000</td>
-                  <td>1.0000</td>
-                  <td>1.0000</td>
-                  <td>0.4186</td>
-                  <td>0.8000</td>
-                </tr>
-                <tr className="is-winner">
-                  <td><strong>Dense Multi-Day · V3 Hybrid Ghost Graph</strong></td>
-                  <td><strong>1.0000</strong></td>
-                  <td><strong>1.0000</strong></td>
-                  <td><strong>1.0000</strong></td>
-                  <td><strong>1.0000</strong></td>
-                  <td><strong>0.0000</strong></td>
-                  <td><strong>0.0000</strong></td>
-                </tr>
-                <tr>
-                  <td>Sparse Cold-Start · V2 Behaviour Graph</td>
-                  <td>0.4167</td>
-                  <td>0.5556</td>
-                  <td>0.4762</td>
-                  <td>0.2667</td>
-                  <td>0.6154</td>
-                  <td>0.5000</td>
-                </tr>
-                <tr className="is-winner">
-                  <td><strong>Sparse Cold-Start · V3 Hybrid Ghost Graph</strong></td>
-                  <td><strong>1.0000</strong></td>
-                  <td><strong>0.7778</strong></td>
-                  <td><strong>0.8750</strong></td>
-                  <td><strong>0.8400</strong></td>
-                  <td><strong>0.0000</strong></td>
-                  <td><strong>0.0000</strong></td>
-                </tr>
+                {BENCHMARK_ROWS.map((row) => (
+                  <tr
+                    key={`${row.scenario}-${row.method}`}
+                    className={row.winner ? 'is-winner' : ''}
+                  >
+                    <td>
+                      {row.winner ? (
+                        <strong>{row.scenario} · {row.method}</strong>
+                      ) : (
+                        `${row.scenario} · ${row.method}`
+                      )}
+                    </td>
+                    <td>{row.winner ? <strong>{row.precision}</strong> : row.precision}</td>
+                    <td>{row.winner ? <strong>{row.recall}</strong> : row.recall}</td>
+                    <td>{row.winner ? <strong>{row.f1}</strong> : row.f1}</td>
+                    <td>{row.winner ? <strong>{row.ari}</strong> : row.ari}</td>
+                    <td>{row.winner ? <strong>{row.incorrect}</strong> : row.incorrect}</td>
+                    <td>{row.winner ? <strong>{row.noise}</strong> : row.noise}</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
+          </div>
+
+          {/* Mobile card breakdown (zero horizontal overflow) */}
+          <div className="lp-bench-cards lp-mobile-only">
+            {BENCHMARK_ROWS.map((row) => (
+              <div
+                key={`m-${row.scenario}-${row.method}`}
+                className={`lp-bench-card ${row.winner ? 'is-winner' : ''}`}
+              >
+                <div className="lp-bench-head">
+                  <span className="lp-bench-scenario">{row.scenario}</span>
+                  {row.winner && <span className="lp-bench-tag">Selected</span>}
+                </div>
+                <div className="lp-bench-method">{row.method}</div>
+                <div className="lp-bench-metrics">
+                  <div><span>Precision</span><strong>{row.precision}</strong></div>
+                  <div><span>Recall</span><strong>{row.recall}</strong></div>
+                  <div><span>F1</span><strong>{row.f1}</strong></div>
+                  <div><span>ARI</span><strong>{row.ari}</strong></div>
+                  <div><span>Wrong Group</span><strong>{row.incorrect}</strong></div>
+                  <div><span>Noise</span><strong>{row.noise}</strong></div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -223,12 +325,13 @@ export default function LandingApp() {
           <span className="lp-eyebrow">Quick Start &amp; Manual ZIP Setup</span>
           <h2>Install and Use Ghost Tab in Minutes</h2>
           <p className="lp-section-desc">
-            You can install Ghost Tab directly from the ready-to-use <code>.zip</code> package
-            (no coding tools needed), or build from source.
+            Install Ghost Tab directly from the ready-to-use <code>.zip</code> package
+            (no coding tools needed), or build from source. <em>Note: Chrome extensions run on
+            desktop Google Chrome; you can preview the UI above on mobile.</em>
           </p>
 
           <div className="lp-zip-banner">
-            <div>
+            <div className="lp-zip-copy">
               <h3>Ready-to-Load Chrome Extension Bundle</h3>
               <p>
                 Contains the compiled Manifest V3 extension (<code>manifest.json</code>, Side Panel UI,
