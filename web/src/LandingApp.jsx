@@ -7,7 +7,11 @@ import {
   Sparkles,
   CheckCircle2,
   Terminal,
-  ExternalLink
+  ExternalLink,
+  Download,
+  Mail,
+  User,
+  FolderArchive
 } from 'lucide-react';
 import MockGhostTabPanel from './MockGhostTabPanel.jsx';
 
@@ -23,8 +27,8 @@ export default function LandingApp() {
           <div className="lp-nav-links">
             <a href="#demo">Demo Video</a>
             <a href="#preview">Interactive UI</a>
-            <a href="#benchmarks">Algorithm</a>
-            <a href="#install">Install in Chrome</a>
+            <a href="#install">Download &amp; Setup</a>
+            <a href="#contact">Contact</a>
             <a
               href="https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab"
               target="_blank"
@@ -38,51 +42,59 @@ export default function LandingApp() {
       </nav>
 
       <header className="lp-hero">
-        <div className="lp-container lp-hero-grid">
-          <div className="lp-hero-copy">
-            <div className="lp-pill-row">
-              <span className="lp-pill">Chrome Manifest V3</span>
-              <span className="lp-pill">100% Local-First</span>
-              <span className="lp-pill">Zero Cloud AI</span>
-            </div>
-            <h1>
-              Your browser remembers <span>what you were doing</span>, not just what you had open.
-            </h1>
-            <p className="lp-lead">
-              Ghost Tab detects interleaved browsing activities inside a single Chrome window,
-              lets you save your <strong>purpose, progress, and next action</strong>, and restores
-              unfinished work without creating duplicate tabs.
+        <div className="lp-container">
+          <div className="lp-creator-intro">
+            <span className="lp-intro-avatar">F</span>
+            <p className="lp-intro-text">
+              &ldquo;Hi, I&apos;m Fayaz, I create, break, learn, and create again.&rdquo;
             </p>
-            <div className="lp-cta-row">
-              <a href="#install" className="lp-btn lp-btn-primary">
-                <Terminal size={16} /> Install Chrome Extension
-              </a>
-              <a href="#preview" className="lp-btn lp-btn-secondary">
-                <Play size={16} /> Try Side Panel Live
-              </a>
-              <a
-                href="https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab"
-                target="_blank"
-                rel="noreferrer"
-                className="lp-btn lp-btn-ghost"
-              >
-                Source Code <ExternalLink size={14} />
-              </a>
-            </div>
           </div>
 
-          <div className="lp-video-card" id="demo">
-            <div className="lp-video-header">
-              <span>30-Second Product Demo (Light Mode Chrome)</span>
-              <span>1080p · MP4</span>
+          <div className="lp-hero-grid">
+            <div className="lp-hero-copy">
+              <div className="lp-pill-row">
+                <span className="lp-pill">Chrome Manifest V3</span>
+                <span className="lp-pill">100% Local-First</span>
+                <span className="lp-pill">Zero Cloud AI</span>
+              </div>
+              <h1>
+                Your browser remembers <span>what you were doing</span>, not just what you had open.
+              </h1>
+              <p className="lp-lead">
+                Ghost Tab detects interleaved browsing activities inside a single Chrome window,
+                lets you save your <strong>purpose, progress, and next action</strong>, and restores
+                unfinished work without creating duplicate tabs.
+              </p>
+              <div className="lp-cta-row">
+                <a
+                  href="/ghost-tab-extension.zip"
+                  download="ghost-tab-extension.zip"
+                  className="lp-btn lp-btn-primary"
+                >
+                  <Download size={16} /> Download Extension (.zip)
+                </a>
+                <a href="#install" className="lp-btn lp-btn-secondary">
+                  <FolderArchive size={16} /> Setup Guide
+                </a>
+                <a href="#preview" className="lp-btn lp-btn-ghost">
+                  <Play size={16} /> Try Side Panel Live
+                </a>
+              </div>
             </div>
-            <video
-              className="lp-video"
-              src="/ghost_tab_demo_30s.mp4"
-              controls
-              playsInline
-              preload="metadata"
-            />
+
+            <div className="lp-video-card" id="demo">
+              <div className="lp-video-header">
+                <span>30-Second Product Demo (Light Mode Chrome)</span>
+                <span>1080p · MP4</span>
+              </div>
+              <video
+                className="lp-video"
+                src="/ghost_tab_demo_30s.mp4"
+                controls
+                playsInline
+                preload="metadata"
+              />
+            </div>
           </div>
         </div>
       </header>
@@ -135,7 +147,7 @@ export default function LandingApp() {
           <span className="lp-eyebrow">Ghost Graph Engine</span>
           <h2>How Ghost Tab separates interleaved activities</h2>
           <p className="lp-section-desc">
-            Instead of naive domain grouping (which merges two separate GitHub or YouTube projects),
+            Instead of naive domain grouping (which merges two separate GitHub or YouTube videos),
             Ghost Tab scores pairs using <code>S(i,j) = 0.50 B + 0.20 T + 0.30 M</code>, applies
             non-utility bridge-hub filtering and Louvain community detection, and expresses confidence
             before suggesting groups.
@@ -208,36 +220,113 @@ export default function LandingApp() {
 
       <section className="lp-section lp-section-alt" id="install">
         <div className="lp-container">
-          <span className="lp-eyebrow">Quick Start</span>
-          <h2>Install Ghost Tab in Google Chrome</h2>
+          <span className="lp-eyebrow">Quick Start &amp; Manual ZIP Setup</span>
+          <h2>Install and Use Ghost Tab in Minutes</h2>
+          <p className="lp-section-desc">
+            You can install Ghost Tab directly from the ready-to-use <code>.zip</code> package
+            (no coding tools needed), or build from source.
+          </p>
+
+          <div className="lp-zip-banner">
+            <div>
+              <h3>Ready-to-Load Chrome Extension Bundle</h3>
+              <p>
+                Contains the compiled Manifest V3 extension (<code>manifest.json</code>, Side Panel UI,
+                service worker, and icons). Extract it once and load into Chrome.
+              </p>
+            </div>
+            <a
+              href="/ghost-tab-extension.zip"
+              download="ghost-tab-extension.zip"
+              className="lp-btn lp-btn-primary"
+            >
+              <Download size={16} /> Download ghost-tab-extension.zip
+            </a>
+          </div>
+
           <div className="lp-steps-grid">
             <div className="lp-step-card">
               <div className="lp-step-num">1</div>
-              <h3>Clone &amp; Build</h3>
+              <h3>Manual Install via ZIP (Easiest)</h3>
+              <ol className="lp-step-list">
+                <li>Click <strong>Download ghost-tab-extension.zip</strong> above.</li>
+                <li>
+                  Unzip (extract) it into a permanent folder (e.g.,{' '}
+                  <code>Documents/ghost-tab-extension</code>). Keep this folder—Chrome reads from it.
+                </li>
+                <li>Open Chrome and go to <code>chrome://extensions</code>.</li>
+                <li>Toggle <strong>Developer mode</strong> on (top-right).</li>
+                <li>Click <strong>Load unpacked</strong> (top-left) and select the extracted folder.</li>
+              </ol>
+            </div>
+
+            <div className="lp-step-card">
+              <div className="lp-step-num">2</div>
+              <h3>Quick Start from Source (Developers)</h3>
               <pre className="lp-code">
 {`git clone https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab.git
 cd ghost-tab
 npm install
 npm run build`}
               </pre>
+              <p className="lp-step-note">
+                Then open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>,
+                click <strong>Load unpacked</strong>, and select the generated <code>dist/</code> folder.
+              </p>
             </div>
-            <div className="lp-step-card">
-              <div className="lp-step-num">2</div>
-              <h3>Load in Chrome</h3>
-              <ol className="lp-step-list">
-                <li>Open <code>chrome://extensions</code> in Google Chrome.</li>
-                <li>Enable <strong>Developer mode</strong> (top-right toggle).</li>
-                <li>Click <strong>Load unpacked</strong>.</li>
-                <li>Select the generated <code>dist/</code> folder.</li>
-              </ol>
-            </div>
+
             <div className="lp-step-card">
               <div className="lp-step-num">3</div>
-              <h3>Open Side Panel</h3>
+              <h3>How to Use After Installing</h3>
+              <ol className="lp-step-list">
+                <li>Pin and click the <strong>Ghost Tab</strong> icon (<code>G</code>) in Chrome&apos;s toolbar to open the Side Panel.</li>
+                <li>Browse normally across tabs—Ghost Tab detects related groups locally and shows <strong>Suggested Activities</strong>.</li>
+                <li>Click <strong>Accept Group</strong>, then save your <strong>Purpose</strong>, <strong>Progress</strong>, and <strong>Next Action</strong>.</li>
+                <li>Click <strong>Resume Activity</strong> anytime to reuse open tabs and reopen missing ones without duplicates.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="lp-section" id="contact">
+        <div className="lp-container">
+          <div className="lp-contact-card">
+            <div className="lp-contact-left">
+              <span className="lp-eyebrow">Creator &amp; Contact</span>
+              <h2>Shaik Fayaz Hussain</h2>
               <p>
-                Click the <strong>Ghost Tab</strong> icon in Chrome&apos;s toolbar to open the
-                Side Panel. All observations, notes, and graph data remain 100% local in IndexedDB.
+                &ldquo;Hi, I&apos;m Fayaz, I create, break, learn, and create again.&rdquo;
               </p>
+            </div>
+            <div className="lp-contact-links">
+              <a href="mailto:sfayazh15@gmail.com" className="lp-contact-item">
+                <Mail size={16} />
+                <div>
+                  <span className="lp-contact-lbl">Email</span>
+                  <strong>sfayazh15@gmail.com</strong>
+                </div>
+              </a>
+              <a
+                href="https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab"
+                target="_blank"
+                rel="noreferrer"
+                className="lp-contact-item"
+              >
+                <GitBranch size={16} />
+                <div>
+                  <span className="lp-contact-lbl">GitHub Repository</span>
+                  <strong>github.com/SHAIKFAYAZHUSSAIN/ghost-tab</strong>
+                </div>
+                <ExternalLink size={14} />
+              </a>
+              <div className="lp-contact-item lp-contact-static">
+                <User size={16} />
+                <div>
+                  <span className="lp-contact-lbl">Author</span>
+                  <strong>Shaik Fayaz Hussain</strong>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -245,7 +334,7 @@ npm run build`}
 
       <footer className="lp-footer">
         <div className="lp-container lp-footer-inner">
-          <span>Ghost Tab — Local-first browser activity memory &amp; resumption</span>
+          <span>Ghost Tab — Built by Shaik Fayaz Hussain · Local-first Manifest V3</span>
           <span>Permissions: tabs · storage · sidePanel · alarms (no history, no scraping)</span>
         </div>
       </footer>

@@ -1,9 +1,12 @@
 # Ghost Tab
 
+> *"Hi, I'm Fayaz, I create, break, learn, and create again."*
+
 > **"Ghost Tab remembers what you were doing, not just what you had open."**
 
-**Live Showcase & Interactive Preview:** [https://dist-web-xi-six.vercel.app](https://dist-web-xi-six.vercel.app)  
-**30-Second Demo Video:** [`media/ghost_tab_demo_30s.mp4`](media/ghost_tab_demo_30s.mp4)
+- **Live Website & Interactive Preview:** [https://getghosttab.vercel.app](https://getghosttab.vercel.app)
+- **Download Extension (.zip):** [https://getghosttab.vercel.app/ghost-tab-extension.zip](https://getghosttab.vercel.app/ghost-tab-extension.zip) (or [`releases/ghost-tab-extension.zip`](releases/ghost-tab-extension.zip))
+- **30-Second Product Demo Video:** [`media/ghost_tab_demo_30s.mp4`](media/ghost_tab_demo_30s.mp4)
 
 ---
 
@@ -32,9 +35,19 @@ Most people keep 20–40+ browser tabs open across multiple unfinished tasks in 
 
 ## How to Install Ghost Tab in Google Chrome
 
-Because Chrome extensions run locally inside your browser (and cannot be installed directly from a static web page outside the Chrome Web Store), follow these quick steps to load Ghost Tab:
+### Option A — Manual Install from `.zip` (Easiest — No Node.js or Git Required)
 
-1. **Clone the repository and build the extension** (requires [Node.js](https://nodejs.org/)):
+1. Download **`ghost-tab-extension.zip`** from [https://getghosttab.vercel.app/ghost-tab-extension.zip](https://getghosttab.vercel.app/ghost-tab-extension.zip) (or grab [`releases/ghost-tab-extension.zip`](releases/ghost-tab-extension.zip) from this repository).
+2. Extract (unzip) it into a permanent folder on your computer (for example, `Documents/ghost-tab-extension`). **Do not delete this folder after loading**, as Chrome reads the extension files from it.
+3. Open Google Chrome and go to `chrome://extensions`.
+4. Enable **Developer mode** (toggle in the top-right corner).
+5. Click **Load unpacked** (top-left toolbar).
+6. Select the extracted folder (the one containing `manifest.json`).
+7. Pin and click the **Ghost Tab** icon (`G`) in Chrome's toolbar to open the **Side Panel**.
+
+### Option B — Quick Start from Source (For Developers)
+
+1. **Clone and build the extension** (requires [Node.js](https://nodejs.org/)):
 
    ```bash
    git clone https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab.git
@@ -43,22 +56,10 @@ Because Chrome extensions run locally inside your browser (and cannot be install
    npm run build
    ```
 
-   *(Note: A pre-built `dist/` folder is also included in this repository if you want to load it right away without building.)*
+   *(To rebuild the downloadable `.zip` package too, run `npm run build:zip`.)*
 
-2. **Open Chrome Extensions:**  
-   In Google Chrome, go to `chrome://extensions`.
-
-3. **Enable Developer mode:**  
-   Turn on the **Developer mode** toggle in the top-right corner.
-
-4. **Click Load unpacked:**  
-   Click **Load unpacked** in the top-left toolbar.
-
-5. **Select the `dist` folder:**  
-   Choose the `ghost-tab/dist` directory.
-
-6. **Open Ghost Tab:**  
-   Click the **Ghost Tab** icon (`G`) in Chrome's toolbar (pin it from the Extensions puzzle menu if hidden) to open the **Side Panel**.
+2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select the generated `dist/` folder.
+3. Click the **Ghost Tab** icon (`G`) in Chrome's toolbar to open the **Side Panel**.
 
 ---
 
@@ -112,35 +113,16 @@ $$S(i,j) = 0.50\,B(i,j) + 0.20\,T(i,j) + 0.30\,M(i,j)$$
 
 ---
 
-## Project Structure & Documentation
-
-```text
-ghost-tab/
-├── src/
-│   ├── background/       # MV3 serviceWorker, tabTracker, graphEngine, activityEngine, storage
-│   ├── components/       # React Side Panel UI (Dashboard, ActivityDetails, MemoryEditor, Settings)
-│   └── services/         # Chrome runtime messaging & state sync helpers
-├── web/                  # Vercel showcase website & interactive browser preview
-├── media/                # 30-second product demo MP4s
-├── scripts/              # Synthetic dataset generator, benchmark runner, video renderer
-├── tests/                # Vitest unit/stress tests + Playwright real Chrome E2E tests
-├── RESEARCH_REPORT.md    # Product, academic, and GitHub research & architecture record
-├── ALGORITHM_EVALUATION.md
-├── THIRD_PARTY_NOTICES
-├── manifest.json         # Chrome Extension Manifest V3
-├── vercel.json           # Vercel build/output configuration
-└── vite.config.js        # Chrome extension Vite build config
-```
-
----
-
-## Development, Testing & Deployment Commands
+## Development, Testing & Packaging Commands
 
 ```bash
 # Build the Chrome Extension into dist/
 npm run build
 
-# Build the Vercel web showcase into dist-web/
+# Build and package releases/ghost-tab-extension.zip
+npm run build:zip
+
+# Build the Vercel web showcase into dist-web/ (includes .zip & demo video)
 npm run build:web
 
 # Run V1 vs V2 vs V3 algorithm benchmarks on synthetic datasets
@@ -152,3 +134,11 @@ npm test
 # Run Playwright real Chrome E2E test against dist/
 npm run test:e2e
 ```
+
+---
+
+## Creator & Contact
+
+**Shaik Fayaz Hussain**  
+Email: [sfayazh15@gmail.com](mailto:sfayazh15@gmail.com)  
+GitHub Repository: [https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab](https://github.com/SHAIKFAYAZHUSSAIN/ghost-tab)

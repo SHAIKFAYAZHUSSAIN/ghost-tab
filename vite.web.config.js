@@ -11,6 +11,7 @@ export default defineConfig({
     viteStaticCopy({
       targets: [
         { src: resolve(__dirname, 'media/ghost_tab_demo_30s.mp4').replace(/\\/g, '/'), dest: '.' },
+        { src: resolve(__dirname, 'releases/ghost-tab-extension.zip').replace(/\\/g, '/'), dest: '.' },
         { src: resolve(__dirname, 'public/icons/*').replace(/\\/g, '/'), dest: 'icons' }
       ]
     })
