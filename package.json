@@ -1,0 +1,29 @@
+{
+  "name": "ghost-tab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ghost Tab remembers what you were doing, not just what you had open.",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "test": "vitest run",
+    "benchmark": "node scripts/benchmark.mjs",
+    "test:e2e": "node tests/e2e/extension.e2e.mjs"
+  },
+  "dependencies": {
+    "graphology": "^0.26.0",
+    "graphology-communities-louvain": "^2.0.2",
+    "idb": "^8.0.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.50.0",
+    "vite": "^6.1.0",
+    "vite-plugin-static-copy": "^2.2.0",
+    "vitest": "^3.0.5"
+  }
+}

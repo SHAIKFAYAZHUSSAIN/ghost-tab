@@ -1,0 +1,1149 @@
+{
+  "dense": {
+    "metadata": {
+      "name": "ghost-tab-synthetic-v1",
+      "seed": 42,
+      "generatedAt": "2026-12-12",
+      "totalTabs": 21,
+      "totalEvents": 102,
+      "activities": [
+        "python_learning",
+        "os_assignment",
+        "ml_research",
+        "job_apps"
+      ],
+      "difficultCases": [
+        "cross-activity shared domains (github.com, youtube.com, stackoverflow.com, docs.google.com)",
+        "similar titles across different activities (Getting Started, README.md, Lecture Tutorial)",
+        "interruptive hub tabs (mail.google.com, www.google.com)",
+        "transient redirect tab (<2s dwell)",
+        "never-revisited orphan tabs (weather, HN)",
+        "6-hour and 44-hour multi-session gaps with resumption"
+      ]
+    },
+    "tabs": [
+      {
+        "id": "t_py_1",
+        "url": "https://docs.python.org/3/tutorial/classes.html",
+        "title": "9. Classes — Python 3.13 Documentation — Getting Started",
+        "activityId": "python_learning",
+        "role": "core",
+        "createdAt": 1796893294261,
+        "lastActiveAt": 1797076086605,
+        "openerTabId": null
+      },
+      {
+        "id": "t_py_2",
+        "url": "https://realpython.com/python3-object-oriented-programming/",
+        "title": "Object-Oriented Programming (OOP) in Python 3",
+        "activityId": "python_learning",
+        "role": "core",
+        "createdAt": 1796893200000,
+        "lastActiveAt": 1797075871374,
+        "openerTabId": null
+      },
+      {
+        "id": "t_py_3",
+        "url": "https://stackoverflow.com/questions/54867/what-is-super-in-python",
+        "title": "Understanding Python super() and inheritance - Stack Overflow",
+        "activityId": "python_learning",
+        "role": "core",
+        "createdAt": 1796893242945,
+        "lastActiveAt": 1796894289236,
+        "openerTabId": "t_py_2"
+      },
+      {
+        "id": "t_py_4",
+        "url": "https://www.youtube.com/watch?v=Ej_02ICOIgs",
+        "title": "Object Oriented Programming with Python - Full Tutorial",
+        "activityId": "python_learning",
+        "role": "core",
+        "createdAt": 1796894086022,
+        "lastActiveAt": 1797075989252,
+        "openerTabId": "t_py_1"
+      },
+      {
+        "id": "t_os_1",
+        "url": "https://canvas.university.edu/courses/cs401/assignments/lab3-threads",
+        "title": "Lab 3: POSIX Threads & Mutex Assignment — CS401",
+        "activityId": "os_assignment",
+        "role": "core",
+        "createdAt": 1796893557111,
+        "lastActiveAt": 1796917005354,
+        "openerTabId": null
+      },
+      {
+        "id": "t_os_2",
+        "url": "https://en.wikipedia.org/wiki/Deadlock",
+        "title": "Deadlock - Synchronization & Mutual Exclusion - Wikipedia",
+        "activityId": "os_assignment",
+        "role": "core",
+        "createdAt": 1796893526809,
+        "lastActiveAt": 1796893830536,
+        "openerTabId": null
+      },
+      {
+        "id": "t_os_3",
+        "url": "https://stackoverflow.com/questions/14888027/mutex-lock-threads-c",
+        "title": "POSIX pthread mutex lock synchronization in C - Stack Overflow",
+        "activityId": "os_assignment",
+        "role": "core",
+        "createdAt": 1796916753157,
+        "lastActiveAt": 1796916753957,
+        "openerTabId": null
+      },
+      {
+        "id": "t_os_4",
+        "url": "https://docs.google.com/document/d/os-lab3-report/edit",
+        "title": "CS401 Lab 3 Deadlock Report Draft - Google Docs",
+        "activityId": "os_assignment",
+        "role": "core",
+        "createdAt": 1796916896814,
+        "lastActiveAt": 1796916897614,
+        "openerTabId": null
+      },
+      {
+        "id": "t_os_5",
+        "url": "https://github.com/student-dev/cs401-pthreads-lab",
+        "title": "README.md - student-dev/cs401-pthreads-lab: Getting Started",
+        "activityId": "os_assignment",
+        "role": "core",
+        "createdAt": 1796893650652,
+        "lastActiveAt": 1796916971717,
+        "openerTabId": null
+      },
+      {
+        "id": "t_ml_1",
+        "url": "https://arxiv.org/abs/2401.12345",
+        "title": "Gradient Boosted Calibration for Tabular Regression - arXiv",
+        "activityId": "ml_research",
+        "role": "core",
+        "createdAt": 1796894405071,
+        "lastActiveAt": 1797076576614,
+        "openerTabId": null
+      },
+      {
+        "id": "t_ml_2",
+        "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+        "title": "1.1. Linear Models — scikit-learn Documentation — Getting Started",
+        "activityId": "ml_research",
+        "role": "core",
+        "createdAt": 1796894333046,
+        "lastActiveAt": 1797076662423,
+        "openerTabId": null
+      },
+      {
+        "id": "t_ml_3",
+        "url": "https://github.com/ml-lab/tabular-calibration-benchmark",
+        "title": "README.md - ml-lab/tabular-calibration-benchmark: Getting Started",
+        "activityId": "ml_research",
+        "role": "core",
+        "createdAt": 1796894592666,
+        "lastActiveAt": 1796894593466,
+        "openerTabId": null
+      },
+      {
+        "id": "t_ml_4",
+        "url": "https://www.youtube.com/watch?v=ml_calib_lecture",
+        "title": "Linear Regression & Model Calibration - Full Lecture Tutorial",
+        "activityId": "ml_research",
+        "role": "core",
+        "createdAt": 1796917146449,
+        "lastActiveAt": 1797076383886,
+        "openerTabId": null
+      },
+      {
+        "id": "t_job_1",
+        "url": "https://www.linkedin.com/jobs/view/software-engineer-backend-9912",
+        "title": "Backend Software Engineer Role - LinkedIn Jobs",
+        "activityId": "job_apps",
+        "role": "core",
+        "createdAt": 1796894808200,
+        "lastActiveAt": 1797076240838,
+        "openerTabId": null
+      },
+      {
+        "id": "t_job_2",
+        "url": "https://boards.greenhouse.io/acmecloud/jobs/44210",
+        "title": "Application for Backend Engineer at AcmeCloud",
+        "activityId": "job_apps",
+        "role": "core",
+        "createdAt": 1796894868019,
+        "lastActiveAt": 1797076335806,
+        "openerTabId": null
+      },
+      {
+        "id": "t_job_3",
+        "url": "https://docs.google.com/document/d/resume-2026-swe/edit",
+        "title": "Software Engineer Resume 2026 Draft - Google Docs",
+        "activityId": "job_apps",
+        "role": "core",
+        "createdAt": 1797076167272,
+        "lastActiveAt": 1797076287088,
+        "openerTabId": null
+      },
+      {
+        "id": "t_hub_gmail",
+        "url": "https://mail.google.com/mail/u/0/#inbox",
+        "title": "Inbox (14) - user@gmail.com - Gmail",
+        "activityId": null,
+        "role": "hub",
+        "createdAt": 1796893508009,
+        "lastActiveAt": 1797076371886,
+        "openerTabId": null
+      },
+      {
+        "id": "t_hub_search",
+        "url": "https://www.google.com/search?q=quick+syntax",
+        "title": "quick syntax - Google Search",
+        "activityId": null,
+        "role": "hub",
+        "createdAt": 1796894323246,
+        "lastActiveAt": 1797076122731,
+        "openerTabId": null
+      },
+      {
+        "id": "t_noise_weather",
+        "url": "https://weather.com/weather/today",
+        "title": "Local Weather Forecast and Conditions",
+        "activityId": null,
+        "role": "orphan",
+        "createdAt": 1796893924770,
+        "lastActiveAt": 1796893925570,
+        "openerTabId": null
+      },
+      {
+        "id": "t_noise_news",
+        "url": "https://news.ycombinator.com/item?id=999999",
+        "title": "Show HN: Weekend retro synth experiment",
+        "activityId": null,
+        "role": "orphan",
+        "createdAt": 1796917063338,
+        "lastActiveAt": 1796917064138,
+        "openerTabId": null
+      },
+      {
+        "id": "t_noise_transient",
+        "url": "https://bit.ly/redirect-check-01",
+        "title": "Redirecting...",
+        "activityId": null,
+        "role": "transient",
+        "createdAt": 1796893922770,
+        "lastActiveAt": 1796893923570,
+        "openerTabId": null
+      }
+    ],
+    "events": [
+      {
+        "type": "created",
+        "tabId": "t_py_2",
+        "timestamp": 1796893200000,
+        "openerTabId": null,
+        "dwellMs": 42145
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_2",
+        "timestamp": 1796893200800,
+        "dwellMs": 42145
+      },
+      {
+        "type": "created",
+        "tabId": "t_py_3",
+        "timestamp": 1796893242945,
+        "openerTabId": "t_py_2",
+        "dwellMs": 50516
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_3",
+        "timestamp": 1796893243745,
+        "dwellMs": 50516
+      },
+      {
+        "type": "created",
+        "tabId": "t_py_1",
+        "timestamp": 1796893294261,
+        "openerTabId": null,
+        "dwellMs": 48815
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796893295061,
+        "dwellMs": 48815
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_2",
+        "timestamp": 1796893343876,
+        "dwellMs": 58542
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796893402418,
+        "dwellMs": 32656
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_3",
+        "timestamp": 1796893435074,
+        "dwellMs": 25345
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796893460419,
+        "dwellMs": 47590
+      },
+      {
+        "type": "created",
+        "tabId": "t_hub_gmail",
+        "timestamp": 1796893508009,
+        "openerTabId": null,
+        "dwellMs": 18000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_gmail",
+        "timestamp": 1796893508809,
+        "dwellMs": 18000
+      },
+      {
+        "type": "created",
+        "tabId": "t_os_2",
+        "timestamp": 1796893526809,
+        "openerTabId": null,
+        "dwellMs": 29502
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_2",
+        "timestamp": 1796893527609,
+        "dwellMs": 29502
+      },
+      {
+        "type": "created",
+        "tabId": "t_os_1",
+        "timestamp": 1796893557111,
+        "openerTabId": null,
+        "dwellMs": 58734
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796893557911,
+        "dwellMs": 58734
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796893616645,
+        "dwellMs": 34007
+      },
+      {
+        "type": "created",
+        "tabId": "t_os_5",
+        "timestamp": 1796893650652,
+        "openerTabId": null,
+        "dwellMs": 39938
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_5",
+        "timestamp": 1796893651452,
+        "dwellMs": 39938
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796893691390,
+        "dwellMs": 29081
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_2",
+        "timestamp": 1796893720471,
+        "dwellMs": 53151
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796893773622,
+        "dwellMs": 56914
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_2",
+        "timestamp": 1796893830536,
+        "dwellMs": 38510
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796893869046,
+        "dwellMs": 53724
+      },
+      {
+        "type": "created",
+        "tabId": "t_noise_transient",
+        "timestamp": 1796893922770,
+        "openerTabId": null,
+        "dwellMs": 1200
+      },
+      {
+        "type": "activated",
+        "tabId": "t_noise_transient",
+        "timestamp": 1796893923570,
+        "dwellMs": 1200
+      },
+      {
+        "type": "created",
+        "tabId": "t_noise_weather",
+        "timestamp": 1796893924770,
+        "openerTabId": null,
+        "dwellMs": 22000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_noise_weather",
+        "timestamp": 1796893925570,
+        "dwellMs": 22000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_2",
+        "timestamp": 1796893947570,
+        "dwellMs": 68883
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796894016453,
+        "dwellMs": 69569
+      },
+      {
+        "type": "created",
+        "tabId": "t_py_4",
+        "timestamp": 1796894086022,
+        "openerTabId": "t_py_1",
+        "dwellMs": 33593
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_4",
+        "timestamp": 1796894086822,
+        "dwellMs": 33593
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796894120415,
+        "dwellMs": 49610
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_4",
+        "timestamp": 1796894170025,
+        "dwellMs": 59887
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1796894229912,
+        "dwellMs": 59324
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_3",
+        "timestamp": 1796894289236,
+        "dwellMs": 34010
+      },
+      {
+        "type": "created",
+        "tabId": "t_hub_search",
+        "timestamp": 1796894323246,
+        "openerTabId": null,
+        "dwellMs": 9000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_search",
+        "timestamp": 1796894324046,
+        "dwellMs": 9000
+      },
+      {
+        "type": "created",
+        "tabId": "t_ml_2",
+        "timestamp": 1796894333046,
+        "openerTabId": null,
+        "dwellMs": 71225
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1796894333846,
+        "dwellMs": 71225
+      },
+      {
+        "type": "created",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894405071,
+        "openerTabId": null,
+        "dwellMs": 56030
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894405871,
+        "dwellMs": 56030
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1796894461901,
+        "dwellMs": 62824
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894524725,
+        "dwellMs": 67941
+      },
+      {
+        "type": "created",
+        "tabId": "t_ml_3",
+        "timestamp": 1796894592666,
+        "openerTabId": null,
+        "dwellMs": 49435
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_3",
+        "timestamp": 1796894593466,
+        "dwellMs": 49435
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894642901,
+        "dwellMs": 34539
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894677440,
+        "dwellMs": 65367
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796894742807,
+        "dwellMs": 51393
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_gmail",
+        "timestamp": 1796894794200,
+        "dwellMs": 14000
+      },
+      {
+        "type": "created",
+        "tabId": "t_job_1",
+        "timestamp": 1796894808200,
+        "openerTabId": null,
+        "dwellMs": 59019
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1796894809000,
+        "dwellMs": 59019
+      },
+      {
+        "type": "created",
+        "tabId": "t_job_2",
+        "timestamp": 1796894868019,
+        "openerTabId": null,
+        "dwellMs": 49539
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_2",
+        "timestamp": 1796894868819,
+        "dwellMs": 49539
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1796894918358,
+        "dwellMs": 38863
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_2",
+        "timestamp": 1796894957221,
+        "dwellMs": 31450
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1796894988671,
+        "dwellMs": 52527
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1796895041198,
+        "dwellMs": 55093
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796916696291,
+        "dwellMs": 56866
+      },
+      {
+        "type": "created",
+        "tabId": "t_os_3",
+        "timestamp": 1796916753157,
+        "openerTabId": null,
+        "dwellMs": 62475
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_3",
+        "timestamp": 1796916753957,
+        "dwellMs": 62475
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796916816432,
+        "dwellMs": 51459
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796916867891,
+        "dwellMs": 28923
+      },
+      {
+        "type": "created",
+        "tabId": "t_os_4",
+        "timestamp": 1796916896814,
+        "openerTabId": null,
+        "dwellMs": 38157
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_4",
+        "timestamp": 1796916897614,
+        "dwellMs": 38157
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796916935771,
+        "dwellMs": 35946
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_5",
+        "timestamp": 1796916971717,
+        "dwellMs": 33637
+      },
+      {
+        "type": "activated",
+        "tabId": "t_os_1",
+        "timestamp": 1796917005354,
+        "dwellMs": 42984
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_gmail",
+        "timestamp": 1796917048338,
+        "dwellMs": 15000
+      },
+      {
+        "type": "created",
+        "tabId": "t_noise_news",
+        "timestamp": 1796917063338,
+        "openerTabId": null,
+        "dwellMs": 19000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_noise_news",
+        "timestamp": 1796917064138,
+        "dwellMs": 19000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1796917083138,
+        "dwellMs": 63311
+      },
+      {
+        "type": "created",
+        "tabId": "t_ml_4",
+        "timestamp": 1796917146449,
+        "openerTabId": null,
+        "dwellMs": 46930
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_4",
+        "timestamp": 1796917147249,
+        "dwellMs": 46930
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796917194179,
+        "dwellMs": 54378
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_4",
+        "timestamp": 1796917248557,
+        "dwellMs": 42217
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796917290774,
+        "dwellMs": 46202
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796917336976,
+        "dwellMs": 39123
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796917376099,
+        "dwellMs": 37046
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1796917413145,
+        "dwellMs": 58229
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_2",
+        "timestamp": 1797075871374,
+        "dwellMs": 35794
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_4",
+        "timestamp": 1797075907168,
+        "dwellMs": 54012
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1797075961180,
+        "dwellMs": 28072
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_4",
+        "timestamp": 1797075989252,
+        "dwellMs": 53392
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1797076042644,
+        "dwellMs": 43961
+      },
+      {
+        "type": "activated",
+        "tabId": "t_py_1",
+        "timestamp": 1797076086605,
+        "dwellMs": 36126
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_search",
+        "timestamp": 1797076122731,
+        "dwellMs": 7000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1797076129731,
+        "dwellMs": 37541
+      },
+      {
+        "type": "created",
+        "tabId": "t_job_3",
+        "timestamp": 1797076167272,
+        "openerTabId": null,
+        "dwellMs": 48919
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_3",
+        "timestamp": 1797076168072,
+        "dwellMs": 48919
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_2",
+        "timestamp": 1797076216991,
+        "dwellMs": 23847
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_1",
+        "timestamp": 1797076240838,
+        "dwellMs": 46250
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_3",
+        "timestamp": 1797076287088,
+        "dwellMs": 48718
+      },
+      {
+        "type": "activated",
+        "tabId": "t_job_2",
+        "timestamp": 1797076335806,
+        "dwellMs": 36080
+      },
+      {
+        "type": "activated",
+        "tabId": "t_hub_gmail",
+        "timestamp": 1797076371886,
+        "dwellMs": 12000
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_4",
+        "timestamp": 1797076383886,
+        "dwellMs": 42059
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1797076425945,
+        "dwellMs": 53514
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1797076479459,
+        "dwellMs": 42742
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1797076522201,
+        "dwellMs": 54413
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_1",
+        "timestamp": 1797076576614,
+        "dwellMs": 46903
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1797076623517,
+        "dwellMs": 38906
+      },
+      {
+        "type": "activated",
+        "tabId": "t_ml_2",
+        "timestamp": 1797076662423,
+        "dwellMs": 39647
+      }
+    ]
+  },
+  "sparse": {
+    "metadata": {
+      "name": "ghost-tab-sparse-coldstart-v1",
+      "seed": 101,
+      "totalTabs": 11,
+      "totalEvents": 25,
+      "activities": [
+        "rust_async",
+        "vite_ext",
+        "apartment_hunt"
+      ]
+    },
+    "tabs": [
+      {
+        "id": "s_rust_1",
+        "url": "https://tokio.rs/tokio/tutorial/spawning",
+        "title": "Spawning | Tokio - An asynchronous Rust runtime",
+        "activityId": "rust_async",
+        "openerTabId": null,
+        "createdAt": 1796997600000,
+        "lastActiveAt": 1796999314500
+      },
+      {
+        "id": "s_rust_2",
+        "url": "https://docs.rs/tokio/latest/tokio/sync/mpsc/index.html",
+        "title": "tokio::sync::mpsc - Rust asynchronous channel",
+        "activityId": "rust_async",
+        "openerTabId": "s_rust_1",
+        "createdAt": 1796997625500,
+        "lastActiveAt": 1796997626000
+      },
+      {
+        "id": "s_rust_3",
+        "url": "https://github.com/tokio-rs/tokio/discussions/4122",
+        "title": "Best practices for async mpsc channels in Tokio",
+        "activityId": "rust_async",
+        "openerTabId": null,
+        "createdAt": 1796999285000,
+        "lastActiveAt": 1796999285500
+      },
+      {
+        "id": "s_vite_1",
+        "url": "https://vite.dev/guide/build.html",
+        "title": "Building for Production | Vite",
+        "activityId": "vite_ext",
+        "openerTabId": null,
+        "createdAt": 1796997671500,
+        "lastActiveAt": 1796999357000
+      },
+      {
+        "id": "s_vite_2",
+        "url": "https://github.com/vitejs/vite/issues/14221",
+        "title": "Rollup multi-entry production build chunk paths in Vite",
+        "activityId": "vite_ext",
+        "openerTabId": "s_vite_1",
+        "createdAt": 1796997694000,
+        "lastActiveAt": 1796997694500
+      },
+      {
+        "id": "s_vite_3",
+        "url": "https://developer.chrome.com/docs/extensions/reference/api/sidePanel",
+        "title": "chrome.sidePanel extension API reference",
+        "activityId": "vite_ext",
+        "openerTabId": null,
+        "createdAt": 1796999332500,
+        "lastActiveAt": 1796999333000
+      },
+      {
+        "id": "s_apt_1",
+        "url": "https://www.zillow.com/apartments/seattle-wa/2br",
+        "title": "Seattle WA 2 Bedroom Apartments for Rent",
+        "activityId": "apartment_hunt",
+        "openerTabId": null,
+        "createdAt": 1796997720500,
+        "lastActiveAt": 1796999408500
+      },
+      {
+        "id": "s_apt_2",
+        "url": "https://docs.google.com/spreadsheets/d/seattle-apartments-budget",
+        "title": "Seattle 2BR Apartments Rent Comparison Sheet",
+        "activityId": "apartment_hunt",
+        "openerTabId": null,
+        "createdAt": 1796999373000,
+        "lastActiveAt": 1796999373500
+      },
+      {
+        "id": "s_apt_3",
+        "url": "https://www.walkscore.com/WA/Seattle",
+        "title": "Seattle Apartments Neighborhood Walk Score",
+        "activityId": "apartment_hunt",
+        "openerTabId": "s_apt_1",
+        "createdAt": 1796997749000,
+        "lastActiveAt": 1796997749500
+      },
+      {
+        "id": "s_hub_mail",
+        "url": "https://mail.google.com/mail/u/0/#inbox",
+        "title": "Inbox - Gmail",
+        "activityId": null,
+        "openerTabId": null,
+        "createdAt": 1796997656000,
+        "lastActiveAt": 1796997656500
+      },
+      {
+        "id": "s_orphan_1",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "title": "Coffee - Wikipedia",
+        "activityId": null,
+        "openerTabId": null,
+        "createdAt": 1796997770500,
+        "lastActiveAt": 1796997771000
+      }
+    ],
+    "events": [
+      {
+        "type": "created",
+        "tabId": "s_rust_1",
+        "timestamp": 1796997600000,
+        "openerTabId": null,
+        "dwellMs": 25000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_rust_1",
+        "timestamp": 1796997600500,
+        "dwellMs": 25000
+      },
+      {
+        "type": "created",
+        "tabId": "s_rust_2",
+        "timestamp": 1796997625500,
+        "openerTabId": "s_rust_1",
+        "dwellMs": 30000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_rust_2",
+        "timestamp": 1796997626000,
+        "dwellMs": 30000
+      },
+      {
+        "type": "created",
+        "tabId": "s_hub_mail",
+        "timestamp": 1796997656000,
+        "openerTabId": null,
+        "dwellMs": 15000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_hub_mail",
+        "timestamp": 1796997656500,
+        "dwellMs": 15000
+      },
+      {
+        "type": "created",
+        "tabId": "s_vite_1",
+        "timestamp": 1796997671500,
+        "openerTabId": null,
+        "dwellMs": 22000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_vite_1",
+        "timestamp": 1796997672000,
+        "dwellMs": 22000
+      },
+      {
+        "type": "created",
+        "tabId": "s_vite_2",
+        "timestamp": 1796997694000,
+        "openerTabId": "s_vite_1",
+        "dwellMs": 26000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_vite_2",
+        "timestamp": 1796997694500,
+        "dwellMs": 26000
+      },
+      {
+        "type": "created",
+        "tabId": "s_apt_1",
+        "timestamp": 1796997720500,
+        "openerTabId": null,
+        "dwellMs": 28000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_apt_1",
+        "timestamp": 1796997721000,
+        "dwellMs": 28000
+      },
+      {
+        "type": "created",
+        "tabId": "s_apt_3",
+        "timestamp": 1796997749000,
+        "openerTabId": "s_apt_1",
+        "dwellMs": 21000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_apt_3",
+        "timestamp": 1796997749500,
+        "dwellMs": 21000
+      },
+      {
+        "type": "created",
+        "tabId": "s_orphan_1",
+        "timestamp": 1796997770500,
+        "openerTabId": null,
+        "dwellMs": 14000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_orphan_1",
+        "timestamp": 1796997771000,
+        "dwellMs": 14000
+      },
+      {
+        "type": "created",
+        "tabId": "s_rust_3",
+        "timestamp": 1796999285000,
+        "openerTabId": null,
+        "dwellMs": 29000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_rust_3",
+        "timestamp": 1796999285500,
+        "dwellMs": 29000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_rust_1",
+        "timestamp": 1796999314500,
+        "dwellMs": 18000
+      },
+      {
+        "type": "created",
+        "tabId": "s_vite_3",
+        "timestamp": 1796999332500,
+        "openerTabId": null,
+        "dwellMs": 24000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_vite_3",
+        "timestamp": 1796999333000,
+        "dwellMs": 24000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_vite_1",
+        "timestamp": 1796999357000,
+        "dwellMs": 16000
+      },
+      {
+        "type": "created",
+        "tabId": "s_apt_2",
+        "timestamp": 1796999373000,
+        "openerTabId": null,
+        "dwellMs": 35000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_apt_2",
+        "timestamp": 1796999373500,
+        "dwellMs": 35000
+      },
+      {
+        "type": "activated",
+        "tabId": "s_apt_1",
+        "timestamp": 1796999408500,
+        "dwellMs": 17000
+      }
+    ]
+  }
+}
